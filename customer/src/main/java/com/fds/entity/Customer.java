@@ -38,10 +38,13 @@ public class Customer {
     @Column(nullable = false, updatable = false)
     private LocalDateTime updatedAt;
 
+    private boolean active;
+
     @PrePersist
     protected void onCreate() {
         createdAt = LocalDateTime.now();
         updatedAt = LocalDateTime.now();
+        active = true;
     }
 
     @PreUpdate
