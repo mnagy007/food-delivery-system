@@ -16,7 +16,7 @@ import java.util.List;
 @Slf4j
 @RequiredArgsConstructor
 @RestController
-@RequestMapping(value = "/api/customers", version = "1")
+@RequestMapping(value = "/api/customers", version = "1.0")
 public class CustomerController {
 
     private final CustomerService customerService;

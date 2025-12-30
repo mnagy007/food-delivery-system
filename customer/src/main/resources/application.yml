@@ -4,6 +4,10 @@ server:
 spring:
   application:
     name: customer-service
+  mvc:
+    apiversion:
+      use:
+        header: X-API-Version
 
   datasource:
     url: jdbc:postgresql://localhost:5432/food_delivery_system
